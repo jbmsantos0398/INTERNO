@@ -1,0 +1,19 @@
+https://www.w3schools.com/icons/fontawesome_icons_text.asp
+
+
+
+
+<!DOCTYPE html><html><head><title>Font Awesome Icons</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"></head><body>
+<!--------------------------------------------
+<i class="fa fa-th-large"></i>
+<i class="fa fa-th-large" style="font-size:24px"></i>
+<i class="fa fa-th-large" style="font-size:36px;"></i>
+<i class="fa fa-th-large" style="font-size:48px;color:red"></i>
+
+<button style="font-size:24px">Button <i class="fa fa-th-large"></i></button>
+
+<i style="font-size:24px" class="fa">&#xf009;</i>
+----------------------------------------->
+</body></html> 
